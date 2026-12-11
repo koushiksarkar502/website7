@@ -3,20 +3,20 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#170d29">
+<meta name="theme-color" content="#0b1d33">
 <title>JODD FUN | Apps Zone</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --bg: #10091d;
-  --panel: #211332;
-  --purple: #a855f7;
-  --pink: #ff4fa3;
-  --orange: #ff9b45;
-  --white: #fff;
-  --muted: #c2b2d4;
+  --bg: #071322;
+  --panel: #10243d;
+  --ice: #7dd3fc;
+  --frost: #e0f2fe;
+  --glacier: #38bdf8;
+  --white: #f8fcff;
+  --muted: #bae6fd;
 }
 
 * {
@@ -31,9 +31,9 @@ html {
 
 body {
   background:
-    radial-gradient(circle at 10% 5%, #8b36c530, transparent 35%),
-    radial-gradient(circle at 90% 40%, #ff4fa31b, transparent 35%),
-    var(--bg);
+    radial-gradient(circle at 12% 8%, rgba(125, 211, 252, 0.22), transparent 36%),
+    radial-gradient(circle at 88% 36%, rgba(224, 242, 254, 0.14), transparent 38%),
+    linear-gradient(180deg, #09182b 0%, #071322 55%, #06101c 100%);
   color: var(--white);
   font-family: 'Outfit', sans-serif;
   min-height: 100vh;
@@ -55,9 +55,9 @@ header {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: #170d29eF;
+  background: rgba(10, 25, 46, 0.86);
   backdrop-filter: blur(18px);
-  border-bottom: 1px solid #ffffff12;
+  border-bottom: 1px solid rgba(224, 242, 254, 0.16);
 }
 
 .brand {
@@ -68,6 +68,7 @@ header {
   font-size: 23px;
   font-weight: 800;
   letter-spacing: 1px;
+  color: var(--frost);
 }
 
 .brand img {
@@ -75,21 +76,28 @@ header {
   height: 45px;
   border-radius: 13px;
   object-fit: cover;
+  border: 1px solid rgba(224, 242, 254, 0.45);
 }
 
 .brand span {
-  color: var(--pink);
+  color: var(--ice);
 }
 
 .menu-btn {
   width: 43px;
   height: 43px;
-  border: 1px solid #a855f755;
-  background: #ffffff0a;
-  color: white;
+  border: 1px solid rgba(186, 230, 253, 0.4);
+  background: rgba(240, 249, 255, 0.08);
+  color: var(--frost);
   border-radius: 13px;
   font-size: 22px;
   cursor: pointer;
+  transition: .2s;
+}
+
+.menu-btn:hover {
+  background: rgba(186, 230, 253, 0.18);
+  border-color: var(--frost);
 }
 
 .menu {
@@ -99,10 +107,11 @@ header {
   right: 6%;
   width: 200px;
   padding: 12px;
-  border: 1px solid #a855f766;
+  border: 1px solid rgba(186, 230, 253, 0.35);
   border-radius: 16px;
-  background: #211332;
-  box-shadow: 0 15px 40px #0008;
+  background: rgba(14, 33, 58, 0.96);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 15px 40px rgba(2, 10, 20, 0.65);
   z-index: 30;
 }
 
@@ -115,11 +124,12 @@ header {
   padding: 12px;
   border-radius: 9px;
   font-size: 17px;
+  color: var(--frost);
 }
 
 .menu a:hover {
-  background: #a855f722;
-  color: #ff79b9;
+  background: rgba(125, 211, 252, 0.16);
+  color: #ffffff;
 }
 
 /* HERO */
@@ -134,18 +144,18 @@ header {
   height: 125px;
   object-fit: cover;
   border-radius: 28px;
-  border: 2px solid #ff70b5;
-  box-shadow: 0 0 35px #ff4fa344;
+  border: 2px solid var(--frost);
+  box-shadow: 0 0 36px rgba(125, 211, 252, 0.35);
   margin-bottom: 24px;
 }
 
 .pill {
   display: inline-block;
   padding: 8px 17px;
-  border: 1px solid #ff4fa366;
+  border: 1px solid rgba(224, 242, 254, 0.45);
   border-radius: 50px;
-  background: #ff4fa315;
-  color: #ff8bc1;
+  background: rgba(224, 242, 254, 0.12);
+  color: var(--frost);
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 2px;
@@ -158,10 +168,11 @@ header {
   font-weight: 900;
   line-height: 1.15;
   margin-bottom: 15px;
+  color: #ffffff;
 }
 
 .hero h1 span {
-  background: linear-gradient(90deg, #c084fc, #ff65a8, #ffae57);
+  background: linear-gradient(90deg, #ffffff, #bae6fd, #7dd3fc);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
@@ -182,10 +193,11 @@ header {
   margin: 15px 0 27px;
   font-family: 'Space Grotesk', sans-serif;
   font-size: 23px;
+  color: #ffffff;
 }
 
 .section-heading span {
-  color: var(--pink);
+  color: var(--ice);
 }
 
 .apps {
@@ -201,16 +213,16 @@ header {
   overflow: hidden;
   padding: 23px;
   border-radius: 23px;
-  border: 1px solid #a855f744;
-  background: linear-gradient(145deg, #29183e, #171024);
-  box-shadow: 0 12px 35px #0004;
+  border: 1px solid rgba(186, 230, 253, 0.28);
+  background: linear-gradient(145deg, rgba(22, 48, 82, 0.92), rgba(11, 25, 45, 0.95));
+  box-shadow: 0 12px 35px rgba(2, 10, 22, 0.45);
   transition: .25s;
 }
 
 .app-card:hover {
   transform: translateY(-5px);
-  border-color: #ff65a8;
-  box-shadow: 0 12px 35px #ff4fa322;
+  border-color: var(--frost);
+  box-shadow: 0 14px 36px rgba(125, 211, 252, 0.22);
 }
 
 .app-card::after {
@@ -220,7 +232,7 @@ header {
   height: 150px;
   right: -70px;
   top: -70px;
-  background: #ff4fa322;
+  background: rgba(224, 242, 254, 0.2);
   filter: blur(45px);
   pointer-events: none;
 }
@@ -237,29 +249,30 @@ header {
   height: 75px;
   border-radius: 18px;
   object-fit: cover;
-  background: #ffffff10;
-  border: 1px solid #ffffff30;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(224, 242, 254, 0.45);
 }
 
 .app-name {
   font-size: 24px;
   font-weight: 800;
   margin-bottom: 5px;
+  color: #ffffff;
 }
 
 .version {
-  color: #c7afd9;
+  color: #bae6fd;
   font-size: 15px;
 }
 
 .app-desc {
-  color: #cbbbd9;
+  color: #dbeafe;
   font-size: 17px;
   line-height: 1.5;
   margin-bottom: 20px;
 }
 
-/* GREEN INSTALL BUTTON */
+/* WINTER FROST-BLUE INSTALL BUTTON */
 
 .install {
   display: flex;
@@ -269,10 +282,10 @@ header {
   width: 100%;
   min-height: 54px;
   border-radius: 50px;
-  background: linear-gradient(100deg, #009d49, #00db72);
-  border: 1px solid #85ffbd;
-  box-shadow: 0 5px 22px #00db7240;
-  color: white;
+  background: linear-gradient(100deg, #0284c7, #38bdf8, #bae6fd);
+  border: 1px solid #ffffff;
+  box-shadow: 0 6px 24px rgba(56, 189, 248, 0.35);
+  color: #061526;
   font-size: 18px;
   font-weight: 800;
   cursor: pointer;
@@ -280,9 +293,9 @@ header {
 }
 
 .install:hover {
-  background: linear-gradient(100deg, #00b858, #43f99b);
+  background: linear-gradient(100deg, #0ea5e9, #7dd3fc, #e0f2fe);
   transform: translateY(-2px);
-  box-shadow: 0 7px 28px #00db7270;
+  box-shadow: 0 8px 28px rgba(186, 230, 253, 0.48);
 }
 
 .install:active {
@@ -296,13 +309,13 @@ header {
   margin: 35px auto 50px;
   padding: 22px;
   text-align: center;
-  background: #ffffff08;
-  border: 1px solid #ffffff18;
+  background: rgba(224, 242, 254, 0.07);
+  border: 1px solid rgba(224, 242, 254, 0.24);
   border-radius: 18px;
 }
 
 .about h3 {
-  color: #ff78b8;
+  color: var(--frost);
   margin-bottom: 10px;
 }
 
@@ -315,15 +328,15 @@ header {
 /* FOOTER */
 
 footer {
-  border-top: 1px solid #ffffff15;
+  border-top: 1px solid rgba(224, 242, 254, 0.16);
   padding: 27px 15px;
   text-align: center;
-  color: #bdaacb;
+  color: #bae6fd;
   font-size: 15px;
 }
 
 footer strong {
-  color: #ff65a8;
+  color: #ffffff;
   font-family: 'Space Grotesk', sans-serif;
 }
 
@@ -335,7 +348,7 @@ footer strong {
   display: none;
   align-items: center;
   justify-content: center;
-  background: #0c0716dd;
+  background: rgba(5, 14, 26, 0.86);
   backdrop-filter: blur(9px);
   z-index: 100;
 }
@@ -348,17 +361,18 @@ footer strong {
   width: min(85%, 300px);
   padding: 30px 20px;
   text-align: center;
-  border: 1px solid #ff65a877;
+  border: 1px solid rgba(224, 242, 254, 0.55);
   border-radius: 22px;
-  background: #211332;
+  background: #0e223d;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
 }
 
 .spinner {
   width: 45px;
   height: 45px;
   margin: 0 auto 18px;
-  border: 4px solid #ffffff20;
-  border-top-color: #ff65a8;
+  border: 4px solid rgba(224, 242, 254, 0.22);
+  border-top-color: #ffffff;
   border-radius: 50%;
   animation: spin .8s linear infinite;
 }
@@ -366,6 +380,7 @@ footer strong {
 .loader-box h3 {
   font-family: 'Space Grotesk', sans-serif;
   margin-bottom: 8px;
+  color: #ffffff;
 }
 
 .loader-box p {
@@ -396,7 +411,7 @@ footer strong {
 </header>
 
 <nav class="menu" id="menu">
-  <a href="#">🏠 Home</a>
+  <a href="#">❄️ Home</a>
   <a href="#apps">📱 All Apps</a>
   <a href="#about">✨ About Us</a>
 </nav>
@@ -404,11 +419,8 @@ footer strong {
 <main>
 
 <section class="hero">
-  <img class="hero-logo"
-       src="https://raw.githubusercontent.com/koushiksarkar502/website7/main/WhatsApp%20Image%202026-10-30%20at%206.16.03%20PM.jpeg"
-       alt="JODD FUN Logo">
 
-  <div class="pill">✨ WELCOME TO JODD FUN</div>
+  <div class="pill">❄️ WELCOME TO JODD FUN</div>
 
   <h1>YOUR FUN<br><span>STARTS HERE!</span></h1>
 
@@ -431,7 +443,7 @@ footer strong {
     </div>
     <p class="app-desc">Explore the Proxy App. Tap below to visit its download page.</p>
     <a class="install" href="https://dasboard7.vercel.app/s/1gvscb">
-       INSTALL NOW 🚀
+       INSTALL NOW ❄️
     </a>
   </article>
 
@@ -445,7 +457,7 @@ footer strong {
     </div>
     <p class="app-desc">Discover the Rare Id. Tap below to visit its download page.</p>
     <a class="install" href="https://dasboard7.vercel.app/s/1gvscb">
-      INSTALL NOW 👾
+      INSTALL NOW 🧊
     </a>
   </article>
 
@@ -466,14 +478,14 @@ footer strong {
 </section>
 
 <section class="about" id="about">
-  <h3>💜 About JODD FUN</h3>
-  <p>JODD FUN is your place to explore apps in a fun and colourful experience. Thanks for visiting!</p>
+  <h3>❄️ About JODD FUN</h3>
+  <p>JODD FUN is your place to explore apps in a fresh, frosty winter experience. Thanks for visiting!</p>
 </section>
 
 </main>
 
 <footer>
-  <p>Made with 💜 by <strong>JODD FUN</strong></p>
+  <p>Made with ❄️ by <strong>JODD FUN</strong></p>
   <p>© <span id="year"></span> JODD FUN. All rights reserved.</p>
 </footer>
 
@@ -521,5 +533,3 @@ document.getElementById('year').textContent = new Date().getFullYear();
 
 </body>
 </html>
-
-Important: "logo.png", "logo2.png", "logo3.png" ko apne app icons se replace karna. Install button linked page kholta hai; actual download us page par depend karta hai.
